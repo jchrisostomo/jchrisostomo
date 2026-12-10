@@ -54,21 +54,15 @@ S3 · Lambda · EventBridge · DMS · Glue · DynamoDB · RDS (PostgreSQL) · At
 
 Pipeline de dados de ponta a ponta, orientado a eventos, com pagamentos instantâneos sintéticos. Roda 100% local, sobre uma AWS emulada, com toda a infraestrutura criada em Terraform.
 
-```mermaid
-flowchart LR
-    A[Simulador] --> B[(PostgreSQL)]
-    B -->|CDC| C[Kinesis]
-    C --> D[Firehose]
-    D --> E[(S3 bronze)]
-    E --> F[dbt silver e gold]
-    F --> G[Metabase]
-```
+| Origem | Streaming | Data lake | Transformação | Consumo |
+| :---: | :---: | :---: | :---: | :---: |
+| Simulador → PostgreSQL | CDC → Kinesis → Firehose | S3 (bronze) | dbt (silver e gold) | Metabase |
 
 ### [data-lab](https://github.com/jchrisostomo/data-lab)
 
 Laboratório de engenharia, análise e ciência de dados que sobe uma AWS local (Floci) com um único comando, sem conta na AWS e sem custo. O `make doctor` faz 17 verificações do ambiente e mostra a correção de cada falha.
 
-```bash
+```text
 git clone https://github.com/jchrisostomo/data-lab.git && cd data-lab
 make build
 ```
@@ -87,4 +81,3 @@ make build
 Disponível como CLT ou como prestador de serviços pela minha empresa, a **Chrysos Data**.
 
 </div>
-
