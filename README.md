@@ -8,7 +8,7 @@ Pipelines na AWS · Modelagem em dbt · Dados de pagamentos
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joao--chrisostomo-0A66C2?style=flat-square)](https://www.linkedin.com/in/joao-chrisostomo/)
 [![E-mail](https://img.shields.io/badge/E--mail-joao.chrisostomo%40gmail.com-555555?style=flat-square)](mailto:joao.chrisostomo@gmail.com)
-![Local](https://img.shields.io/badge/Uberl%C3%A2ndia%2C%20MG-Remoto-2EA44F?style=flat-square)
+[![Local](https://img.shields.io/badge/Uberl%C3%A2ndia%2C%20MG-Remoto-2EA44F?style=flat-square)](https://www.linkedin.com/in/joao-chrisostomo/)
 
 </div>
 
@@ -27,19 +27,19 @@ São 10 anos em TI, e os últimos 5 com dados. No meu último trabalho, numa pla
 
 ## Stack
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-B8A300?style=for-the-badge)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
+[![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)](https://en.wikipedia.org/wiki/SQL)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)](https://www.python.org/)
+[![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge)](https://spark.apache.org/docs/latest/api/python/)
+[![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge)](https://www.getdbt.com/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)](https://aws.amazon.com/)
+[![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge)](https://airflow.apache.org/)
+[![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge)](https://www.terraform.io/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge)](https://www.docker.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge)](https://www.postgresql.org/)
+[![ClickHouse](https://img.shields.io/badge/ClickHouse-B8A300?style=for-the-badge)](https://clickhouse.com/)
+[![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)](https://aws.amazon.com/dynamodb/)
+[![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge)](https://www.metabase.com/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)](https://www.microsoft.com/power-platform/products/power-bi)
 
 <details>
 <summary>Serviços AWS que já usei em produção</summary>
